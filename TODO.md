@@ -1,1 +1,0 @@
-- [x] Step 1: Rename userinterface.java → UserInterface.java&#10;- [x] Step 2: Rename alertmodule.java → AlertModule.java&#10;- [x] Step 2.5: Rename main.java → Main.java&#10;- [x] Step 2.6: Add package to URLProcessingModule.java&#10;- [ ] Step 3: Compile with javac *.java&#10;- [ ] Step 4: Run java com.phishing.Main&#10;- [ ] Step 5: Test functionality
