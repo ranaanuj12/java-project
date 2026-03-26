@@ -1,4 +1,4 @@
-//package com.phishing.url;
+package com.phishing.url;
 
 import java.net.MalformedURLException;
 import java.net.URL;
